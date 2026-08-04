@@ -1,5 +1,15 @@
 # 🎟️ Online Ticket Booking System
 
+
+![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=openjdk)
+![Spring MVC](https://img.shields.io/badge/Spring-MVC-6DB33F?style=for-the-badge&logo=spring)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven)
+![Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat)
+![JSP](https://img.shields.io/badge/JSP-Java-blue?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
 A full-stack **Online Ticket Booking System** built using **Java, Spring MVC, Hibernate (JPA), MySQL, JSP, and Apache Tomcat**. The application enables users to browse events, book tickets, generate e-tickets, and allows administrators to manage events and bookings through a dedicated dashboard.
 
 ---
